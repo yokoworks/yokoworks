@@ -6,7 +6,7 @@ I'm a product designer specialising in UX architecture and software engineering.
 
 My engineering experience includes leading the architecture and implementation of a learning platform MVP in Next.js and TypeScript as the only engineer building its interfaces, including designing and implementing interaction behaviour and recovery flows. I have also developed financial SaaS products, internal tools and game code.
 
-On a recent energy operations dashboard, I led UX architecture and contributed to joint front-end implementation. Part of my prototype code was reused in production, and my code review corrections were applied as written. Both features are in operational use.
+On a recent energy operations dashboard, I led UX architecture for new features and improvements and contributed to joint front-end implementation. Part of my prototype code was reused in production, and my code review corrections were applied as written. The two features covered in my case study are in operational use.
 
 My design background includes over seven years of freelance UI/UX design, design direction and front-end development across 20+ websites and web applications, covering UX strategy, information architecture, user flows and interface design. I also have a background in advertising strategy, connecting user needs with business objectives and measurable outcomes.
 
