@@ -4,16 +4,22 @@
 
 I'm a product designer specialising in UX architecture and software engineering. I work out how a product behaves in use: what happens after an action, where data goes, which side validates what, and how someone understands an error and recovers. Then I build it, from working prototypes to production code.
 
-My engineering experience includes leading the architecture and implementation of a learning platform MVP in Next.js and TypeScript as the only engineer building its interfaces, developing financial SaaS products, and working on game code and internal developer tools. On a recent energy operations dashboard, part of my prototype code was reused in production.
+My engineering experience includes leading the architecture and implementation of a learning platform MVP in Next.js and TypeScript as the only engineer building its interfaces, including designing and implementing interaction behaviour and recovery flows. I have also developed financial SaaS products, internal tools and game code.
+
+On a recent energy operations dashboard, I led UX architecture and contributed to joint front-end implementation. Part of my prototype code was reused in production, and my code review corrections were applied as written. Both features are in operational use.
+
+My design background includes over seven years of freelance UI/UX design, design direction and front-end development across 20+ websites and web applications, covering UX strategy, information architecture, user flows and interface design. I also have a background in advertising strategy, connecting user needs with business objectives and measurable outcomes.
 
 I use AI coding tools in my everyday work and check what they suggest against the actual code and the specification.
+
+[Read the energy operations dashboard case study](https://ux.solastudio.studio/case-study)
 
 ## Focus areas
 
 - **Applications in TypeScript, React and Next.js:** features, reusable components and data handling, from prototype to production.
-- **Product design and behaviour:** translating user needs and requirements into Figma designs, interactions, UI states, validation, error handling and recovery flows.
+- **Product design and behaviour:** translating user needs and business requirements into information architecture, user flows, interaction design, Figma designs, UI states, validation, error handling and recovery flows.
 - **Data flows and API agreements:** working with back-end engineers on data contracts and on which side is responsible for what.
-- **Accessibility in the codebase:** semantic HTML, ARIA, keyboard interaction, focus behaviour and screen-reader support, with automated and manual checks.
+- **Accessibility in the codebase:** semantic HTML, ARIA, keyboard interaction, focus behaviour and screen-reader support, with automated and manual checks. IAAP CPACC certified.
 - **Specifications and code review:** documenting decisions and their reasoning, and checking the working product against the agreed behaviour.
 
 
