@@ -12,7 +12,7 @@ My design background includes over seven years of freelance UI/UX design, design
 
 I use AI coding tools in my everyday work and check what they suggest against the actual code and the specification.
 
-[Read the energy operations dashboard case study](https://ux.solastudio.studio/case-study)
+[Read the energy operations dashboard case study](https://portfolio.solastudio.studio/work/energy-dashboard)
 
 ## Focus areas
 
@@ -38,9 +38,7 @@ The implementation shows how validation rules, UI states, feedback and recovery 
 **Stack:** Next.js / TypeScript / Tailwind CSS / Radix UI
 
 - [Live demo](https://ux-sample-dashboard.solastudio.studio/)
-- [Interactive specification](https://ux.solastudio.studio/shift-upload-sample)
-- [Figma design](https://www.figma.com/design/mLdmFMaurH8tFL0VwA6TuK/Linden-Bakery---Caf%C3%A9---Staff-Schedule-Dashboard?node-id=0-1)
-- [Source code](https://github.com/yokoworks/ux-sample-dashboard)
+- [See Detail](https://portfolio.solastudio.studio/work/shift-upload)
 
 ---
 
@@ -52,8 +50,7 @@ A screen and API specification for the mobile web guide of a fictional museum. V
 
 The specification covers offline access to loaded content, saving and synchronisation, past visits that retain the display arrangements of their dates, and artwork images that can no longer be shown after their permitted period. Includes 44 Figma screens across seven sections and a draft seven-endpoint API contract.
 
-- [Specification](https://ux.solastudio.studio/museum-guide-sample)
-- [Figma design](https://www.figma.com/design/f2oPWX0hIw9fsvD9GT3ubS/Northlight-Museum)
+- [See Detail](https://portfolio.solastudio.studio/work/northlight-museum-guide)
 
 ---
 
@@ -65,8 +62,7 @@ A screen and API specification for a fictional online retailer's internal return
 
 The specification covers role-specific queues, handovers, conditional approvals, delayed payment-provider results, and work left after a refund. Includes 11 Figma screen states, a 13-state return model and a draft five-endpoint API contract.
 
-- [Specification](https://ux.solastudio.studio/returns-sample)
-- [Figma design](https://www.figma.com/design/DZUL2eR5fbadtdTwnLrrrY/Halden-Home-Refund-Dashboard?node-id=9-2&t=ZbKuHw7Ys8sGDGBl-1)
+- [See Detail](https://portfolio.solastudio.studio/work/returns-refunds)
 
 ---
 
@@ -98,6 +94,6 @@ Built with accessible keyboard interactions, screen reader feedback and reduced-
 
 ## Links
 
-- [Portfolio](https://ux.solastudio.studio/)
+- [Portfolio](https://portfolio.solastudio.studio/)
 - [LinkedIn](https://www.linkedin.com/in/yokoworks/)
 - [Medium](https://medium.com/@yokoworks)
