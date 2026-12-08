@@ -24,6 +24,8 @@ Part of my prototype code was reused in production, and my code review correctio
 ### Contrastly
 **Colour decisions in context.**
 
+[![Contrastly: selecting colours updates contextual UI previews and WCAG contrast results](images/contrastly.gif)](https://contrastly.solastudio.studio/)
+
 A colour contrast and design-token tool that brings palette selection, contextual UI previews and WCAG checks into one workflow.
 
 I designed and built the interface, including keyboard interaction, screen reader feedback, reduced-motion support and token import/export. Tested with Playwright, axe-core and VoiceOver.
@@ -35,6 +37,8 @@ I designed and built the interface, including keyboard interaction, screen reade
 ### strand.
 **A salon's identity, carried through to its working features.**
 
+[![strand.: exploring styles, making a booking, and viewing the same booking in the salon timeline](images/strand.gif)](https://salon-demo.solastudio.studio/?lang=en)
+
 A booking and client-management app for a fictional Tokyo salon, connecting a distinctive brand identity with the customer journey and daily salon operations.
 
 I designed and built the Japanese/English demo, from art direction and interactive visuals to booking flows, availability rules and the salon timeline.
@@ -45,6 +49,8 @@ I designed and built the Japanese/English demo, from art direction and interacti
 
 ### Mullion
 **Shared structure. Distinct products.**
+
+[![Mullion: shared components change theme, density, keyboard focus, busy state and unavailable state with an explanation](images/mullion.gif)](https://mullion.solastudio.studio/)
 
 A design system shared by two operational product concepts, each with its own visual identity and workflow.
 
