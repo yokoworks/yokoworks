@@ -9,8 +9,6 @@ My software engineering background helps me explore ideas in working prototypes,
 - **4+ years** of professional UI implementation experience
 - **IAAP CPACC** — accessibility certification
 
-[Portfolio](https://portfolio.solastudio.studio/)
-
 ## Recent client work
 
 On a smart-city energy operations dashboard, I led UI/UX design for new features and improvements, from operational interviews through interface specifications and joint implementation.
