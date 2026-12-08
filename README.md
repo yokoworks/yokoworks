@@ -9,7 +9,7 @@ My software engineering background helps me explore ideas in working prototypes,
 - **4+ years** of professional UI implementation experience
 - **IAAP CPACC** — accessibility certification
 
-[Portfolio](https://portfolio.solastudio.studio/) · [LinkedIn](https://www.linkedin.com/in/yokoworks/)
+[Portfolio](https://portfolio.solastudio.studio/)
 
 ## Recent client work
 
