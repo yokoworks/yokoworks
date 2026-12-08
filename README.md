@@ -1,4 +1,4 @@
-# Hi, I'm Yoko — a Product Designer
+# Hi, I'm Yoko — a Product Designer 🦋
 
 I design information, interfaces and interactions around user needs and business goals, bringing visual design and product behaviour together.
 
