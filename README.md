@@ -2,16 +2,18 @@
 
 I design information, interfaces and interactions around user needs and business goals, bringing visual design and product behaviour together.
 
-My software engineering background helps me explore ideas in working prototypes, collaborate with engineers and carry designs through implementation. I work with Figma, React, Next.js and TypeScript.
+I work with teams to clarify design problems and priorities, explore alternatives in Figma and interactive prototypes, and share the reasoning behind design decisions. My software engineering background helps me collaborate with engineers and bring designs to life.
 
 - **8 years** of professional UI/UX design experience
-- **120+** web applications, websites and other projects I've worked on
+- **120+** projects I've worked on, including web applications and websites
 - **4+ years** of professional UI implementation experience
-- **IAAP CPACC** — accessibility certification
+- **IAAP CPACC** — international accessibility certification
 
 ## Recent client work
 
 On a smart-city energy operations dashboard, I led UI/UX design for new features and improvements, from operational interviews through interface specifications and joint implementation.
+
+I shaped planning views and daily workflows around the operations team's needs and existing spreadsheet workflow, making the target, progress and outcome of changes clear.
 
 Part of my prototype code was reused in production, and my code review corrections were applied as written. The operation planning and mode-switching features presented in my case study are both in operational use.
 
