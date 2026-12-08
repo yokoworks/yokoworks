@@ -1,99 +1,77 @@
-# Hi, I'm Yoko — Product Designer & Software Engineer 👋
+# Hi, I'm Yoko — a Product Designer
 
-**I design how a product behaves, then build it with TypeScript, React and Next.js.**
+I design information, interfaces and interactions around user needs and business goals, bringing visual design and product behaviour together.
 
-I'm a product designer specialising in UX architecture and software engineering. I work out how a product behaves in use: what happens after an action, where data goes, which side validates what, and how someone understands an error and recovers. Then I build it, from working prototypes to production code.
+My software engineering background helps me explore ideas in working prototypes, collaborate with engineers and carry designs through implementation. I work with Figma, React, Next.js and TypeScript.
 
-My engineering experience includes leading the architecture and implementation of a learning platform MVP in Next.js and TypeScript as the only engineer building its interfaces, including designing and implementing interaction behaviour and recovery flows. I have also developed financial SaaS products, internal tools and game code.
+- **8 years** of professional UI/UX design experience
+- **120+** websites, applications and games I've worked on
+- **4+ years** of professional UI implementation experience
+- **IAAP CPACC** — accessibility certification
 
-On a recent energy operations dashboard, I led UX architecture for new features and improvements and contributed to joint front-end implementation. Part of my prototype code was reused in production, and my code review corrections were applied as written. The two features covered in my case study are in operational use.
+[Portfolio](https://portfolio.solastudio.studio/) · [LinkedIn](https://www.linkedin.com/in/yokoworks/)
 
-My design background includes over seven years of freelance UI/UX design, design direction and front-end development across 20+ websites and web applications, covering UX strategy, information architecture, user flows and interface design. I also have a background in advertising strategy, connecting user needs with business objectives and measurable outcomes.
+## Recent client work
 
-I use AI coding tools in my everyday work and check what they suggest against the actual code and the specification.
+On a smart-city energy operations dashboard, I led UI/UX design for new features and improvements, from operational interviews through interface specifications and joint implementation.
 
-[Read the energy operations dashboard case study](https://portfolio.solastudio.studio/work/energy-dashboard)
+Part of my prototype code was reused in production, and my code review corrections were applied as written. The operation planning and mode-switching features presented in my case study are both in operational use.
 
-## Focus areas
+[Read the case study](https://portfolio.solastudio.studio/work/energy-dashboard)
 
-- **Applications in TypeScript, React and Next.js:** features, reusable components and data handling, from prototype to production.
-- **Product design and behaviour:** translating user needs and business requirements into information architecture, user flows, interaction design, Figma designs, UI states, validation, error handling and recovery flows.
-- **Data flows and API agreements:** working with back-end engineers on data contracts and on which side is responsible for what.
-- **Accessibility in the codebase:** semantic HTML, ARIA, keyboard interaction, focus behaviour and screen-reader support, with automated and manual checks. IAAP CPACC certified.
-- **Specifications and code review:** documenting decisions and their reasoning, and checking the working product against the agreed behaviour.
+## Selected work
 
+### Contrastly
+**Colour decisions in context.**
 
----
+A colour contrast and design-token tool that brings palette selection, contextual UI previews and WCAG checks into one workflow.
 
-## Main projects
+I designed and built the interface, including keyboard interaction, screen reader feedback, reduced-motion support and token import/export. Tested with Playwright, axe-core and VoiceOver.
 
-### Daily Shift Upload — from specification to working dashboard
+**Next.js · React · TypeScript · Tailwind CSS · Radix UI**
 
-![Staff schedule dashboard after a successful CSV upload](https://raw.githubusercontent.com/yokoworks/ux-sample-dashboard/main/public/images/mock-anim.gif)
+[Try Contrastly](https://contrastly.solastudio.studio/) · [Design case study](https://portfolio.solastudio.studio/work/contrastly)
 
-One workflow, three connected representations: an interactive specification, Figma designs, and a working Next.js dashboard.
+### strand.
+**A salon's identity, carried through to its working features.**
 
-The implementation shows how validation rules, UI states, feedback and recovery decisions carry through from specification to working code.
+A booking and client-management app for a fictional Tokyo salon, connecting a distinctive brand identity with the customer journey and daily salon operations.
 
-**Stack:** Next.js / TypeScript / Tailwind CSS / Radix UI
+I designed and built the Japanese/English demo, from art direction and interactive visuals to booking flows, availability rules and the salon timeline.
 
-- [Live demo](https://ux-sample-dashboard.solastudio.studio/)
-- [See Detail](https://portfolio.solastudio.studio/work/shift-upload)
+**Next.js · React · TypeScript · Motion · Canvas**
 
----
+[Explore the demo](https://salon-demo.solastudio.studio/?lang=en) · [Design case study](https://portfolio.solastudio.studio/work/strand-salon-booking)
 
-### Museum Mobile Guide — screen and API specification (concept)
+### Mullion
+**Shared structure. Distinct products.**
 
-![Museum guide artwork detail](images/museum-guide.png)
+A design system shared by two operational product concepts, each with its own visual identity and workflow.
 
-A screen and API specification for the mobile web guide of a fictional museum. Visitors open the guide via a QR code to find artworks, read or listen to content, and save works without creating an account.
+I created the token architecture, published Figma library and fourteen shared React components. The interactive showcase brings together themes, density, component states and documented interaction rules, with accessibility built into the design and implementation.
 
-The specification covers offline access to loaded content, saving and synchronisation, past visits that retain the display arrangements of their dates, and artwork images that can no longer be shown after their permitted period. Includes 44 Figma screens across seven sections and a draft seven-endpoint API contract.
+**Figma · React · TypeScript · Design tokens**
 
-- [See Detail](https://portfolio.solastudio.studio/work/northlight-museum-guide)
+[Explore Showcase](https://mullion.solastudio.studio/) · [Figma library](https://www.figma.com/design/gra50WKCC1G76cv5TYO68X/Mullion-%E2%80%94-Library?node-id=0-1)
 
----
+## Working practice
 
-### Returns & Refunds — screen and API specification (concept)
-
-![Returns and refunds approval screen](images/returns-refunds.png)
-
-A screen and API specification for a fictional online retailer's internal returns and refunds workflow, shared by returns inspectors, support agents and team leads.
-
-The specification covers role-specific queues, handovers, conditional approvals, delayed payment-provider results, and work left after a refund. Includes 11 Figma screen states, a 13-state return model and a draft five-endpoint API contract.
-
-- [See Detail](https://portfolio.solastudio.studio/work/returns-refunds)
-
----
-
-### Contrastly — colour contrast and design token tool
-
-![Contrastly colour contrast tool](images/contrastly.gif)
-
-A colour contrast tool supporting Tailwind CSS, Radix Colors, Open Color, shadcn/ui themes and custom palettes. Preview colour combinations in real UI contexts, check WCAG contrast instantly, and import or export design tokens.
-
-For a playful touch, Liquid Colour Transfer animates a drop of colour travelling from the palette into the preview, spreading and settling with a gentle wobble.
-
-Built with accessible keyboard interactions, screen reader feedback and reduced-motion support. Tested with Playwright, axe-core and VoiceOver.
-
-**Stack:** Next.js / TypeScript / Tailwind CSS / Radix UI / shadcn/ui
-
-- [Open app](https://contrastly.solastudio.studio/)
-
----
+I use AI tools for design exploration, prototyping and development, checking their output against the design intent, actual code and agreed specifications. I'm experienced in asynchronous, international teams.
 
 ## Writing
 
 - [From Universal Design to Personalized Interfaces](https://medium.com/design-bootcamp/from-universal-design-to-personalized-interfaces-rethinking-accessibility-3f0d9b31150b?sharedUserId=yokoworks)  
-  Featured in Bootcamp / UX Collective
+  Published in Bootcamp / UX Collective.
 
 - [A Quiet Shift — How Emotional Insight Became My First UX Lesson](https://medium.com/design-bootcamp/a-quiet-shift-how-emotional-insight-became-my-first-ux-lesson-d1a654bc7490?sharedUserId=yokoworks)  
-  Featured in Bootcamp / UX Collective and selected for Boost
-
----
+  Published in Bootcamp / UX Collective and selected for Medium Boost.
 
 ## Links
+
+I'm open to contract product design and UI/UX projects, and collaborations with product and development teams.
 
 - [Portfolio](https://portfolio.solastudio.studio/)
 - [LinkedIn](https://www.linkedin.com/in/yokoworks/)
 - [Medium](https://medium.com/@yokoworks)
+- [Sola Studio](https://solastudio.studio/)
+- [Sola Journal](https://www.solajournal.org/)
