@@ -5,7 +5,7 @@ I design information, interfaces and interactions around user needs and business
 My software engineering background helps me explore ideas in working prototypes, collaborate with engineers and carry designs through implementation. I work with Figma, React, Next.js and TypeScript.
 
 - **8 years** of professional UI/UX design experience
-- **120+** websites, applications and games I've worked on
+- **120+** web applications, websites and other projects I've worked on
 - **4+ years** of professional UI implementation experience
 - **IAAP CPACC** — accessibility certification
 
